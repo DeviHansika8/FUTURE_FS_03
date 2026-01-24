@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Adidas Rebrand | Impossible Is Nothing</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<header class="navbar">
+    <h1 class="logo">adidas</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- ===== HERO ===== -->
+<section id="home" class="hero">
+    <h2>IMPOSSIBLE IS NOTHING</h2>
+    <p>AI-powered sportswear for the next generation.</p>
+    <button onclick="scrollToProducts()">Shop Now</button>
+</section>
+
+<!-- ===== PRODUCTS ===== -->
+<section id="products" class="products">
+    <h2>Featured Products</h2>
+    <div class="product-grid">
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519" alt="Ultraboost">
+            <h3>Ultraboost</h3>
+            <p>High-performance running shoes</p>
+            <button onclick="addToCart('Ultraboost')">Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1584735175315-9d5df23860e6" alt="NMD R1">
+            <h3>NMD R1</h3>
+            <p>Street-ready comfort wear</p>
+            <button onclick="addToCart('NMD R1')">Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1606813902779-bb61b30dbf41" alt="Predator">
+            <h3>Predator</h3>
+            <p>Precision football boots</p>
+            <button onclick="addToCart('Predator')">Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1618354691229-88d47f285158" alt="Training Jacket">
+            <h3>Training Jacket</h3>
+            <p>Lightweight & breathable</p>
+            <button onclick="addToCart('Training Jacket')">Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1598300057533-348f3b4fbd6e" alt="Adilette Slides">
+            <h3>Adilette Slides</h3>
+            <p>Classic comfort slides</p>
+            <button onclick="addToCart('Adilette Slides')">Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1594737625785-57b2a9f2c4b4" alt="Sports Hoodie">
+            <h3>Sports Hoodie</h3>
+            <p>Cozy & stylish for everyday sports</p>
+            <button onclick="addToCart('Sports Hoodie')">Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1598300057675-bc5f36e3f9e1" alt="Running Shorts">
+            <h3>Running Shorts</h3>
+            <p>Lightweight, breathable, quick-dry</p>
+            <button onclick="addToCart('Running Shorts')">Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1598300057555-7c1f7eeb9150" alt="Track Pants">
+            <h3>Track Pants</h3>
+            <p>Comfortable for sports & leisure</p>
+            <button onclick="addToCart('Track Pants')">Add to Cart</button>
+        </div>
+    </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section id="about" class="about">
+    <h2>About Adidas</h2>
+    <p>
+        Adidas is a global leader in sportswear innovation. This AI-rebranded website highlights
+        minimalistic design, high-performance products, and a modern digital shopping experience.
+        Our mission is to make sports accessible, stylish, and sustainable for everyone.
+    </p>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <input type="text" placeholder="Your Name">
+    <input type="email" placeholder="Your Email">
+    <textarea rows="4" placeholder="Your Message"></textarea>
+    <button onclick="sendMessage()">Send Message</button>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+    <p>© 2026 Adidas AI Rebrand Project</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
